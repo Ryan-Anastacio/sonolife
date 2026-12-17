@@ -19,13 +19,13 @@ b,strong{font-weight:700}
 .hero{position:relative;height:640rem}
 .cloud,.bed{position:absolute;pointer-events:none}
 .cloud--left{left:0;top:0;width:160rem;height:640rem;-webkit-mask-image:linear-gradient(90deg,#000 75%,transparent);mask-image:linear-gradient(90deg,#000 75%,transparent)}
-.cloud--bottom{left:262rem;top:380rem;width:178rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,transparent,#000 30%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,transparent,#000 30%);mask-composite:intersect}
+.cloud--bottom{left:262rem;top:380rem;width:178rem;animation:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,transparent,#000 30%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,transparent,#000 30%,#000 96%,transparent);mask-composite:intersect}
 .cloud--fright{left:470rem;top:0;width:368rem;animation:none}
 .cloud--top{left:520rem;top:0;width:318rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%);mask-image:linear-gradient(90deg,transparent,#000 25%)}
-.bed--hero{left:432rem;top:150rem;width:406rem;z-index:3;-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent)}
+.bed--hero{left:432rem;top:150rem;width:406rem;z-index:3;-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%,#000 96%,transparent);mask-image:linear-gradient(180deg,transparent,#000 10%,#000 96%,transparent)}
 
 .card{position:absolute;border-radius:26rem;box-shadow:0 12rem 30rem rgba(0,50,120,.3)}
-.form-card{left:101rem;top:98rem;width:361rem;height:378rem;padding:30rem 0 0 49rem;z-index:2;background:linear-gradient(170deg,#abc8e3 0%,#c9e0f6 35%,#e3effd 70%,#ecf3ff 100%)}
+.form-card{left:101rem;top:98rem;width:361rem;height:378rem;padding:30rem 0 0 49rem;z-index:2;box-shadow:0 2rem 6rem rgba(0,50,120,.12);background:linear-gradient(170deg,#abc8e3 0%,#c9e0f6 35%,#e3effd 70%,#ecf3ff 100%)}
 .logo{width:96rem}
 .form-card h1{margin-top:20rem;width:240rem;font-size:15rem;line-height:20rem;font-weight:600}
 .sub{font-size:10rem;line-height:14rem;color:#3d4c63;font-weight:400}
