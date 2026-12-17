@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonolife – Encontre o colchão ideal</title>
+<meta name="claude:search" content="Landing page de cadastro da Sonolife Colchões Planejados, com céu azul, nuvens e camas box. O visitante preenche nome e e-mail para receber atendimento, lê para quem é o colchão e vê o telefone e o QR Code de contato. Os elementos entram descendo de cima com animação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== HERO / CADASTRO ========== -->
+<header class="hero">
+  <img class="cloud cloud--left" src="assets/clouds-hero-left.png" alt="">
+  <img class="cloud cloud--top" src="assets/clouds-hero-top.png" alt="">
+  <img class="cloud cloud--bottom" src="assets/clouds-hero-bottom.png" alt="">
+  <img class="bed bed--hero" data-enter style="--d:.6s" src="assets/bed-hero.png" alt="Cama box Sonolife azul marinho sobre nuvens">
+
+  <div class="card form-card" data-enter style="--d:.1s">
+    <img class="logo" src="assets/logo.png" alt="Sonolife Colchões Planejados">
+    <h1 data-enter style="--d:.4s">Encontre o colchão ideal para suas noites de descanso!</h1>
+    <p class="sub" data-enter style="--d:.6s">Preencha o formulário e receba um atendimento personalizado da Sonolife.</p>
+
+    <p class="vagas" data-enter style="--d:.8s">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#132a4a" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#132a4a" stroke-width="1.8" stroke-linecap="round"/><g fill="#132a4a"><rect x="5.5" y="12.3" width="2.2" height="1.9"/><rect x="9" y="12.3" width="2.2" height="1.9"/><rect x="12.5" y="12.3" width="2.2" height="1.9"/><rect x="16" y="12.3" width="2.2" height="1.9"/><rect x="5.5" y="16" width="2.2" height="1.9"/><rect x="9" y="16" width="2.2" height="1.9"/><rect x="12.5" y="16" width="2.2" height="1.9"/><rect x="16" y="16" width="2.2" height="1.9"/></g></svg>
+      <strong>ÚLTIMAS VAGAS!</strong>
+    </p>
+
+    <form id="cadastro" novalidate data-enter style="--d:1s">
+      <label class="sr-only" for="nome">Seu nome</label>
+      <input id="nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
+      <label class="sr-only" for="email">Seu melhor e-mail</label>
+      <input id="email" name="email" type="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+      <button type="submit">QUERO ME INSCREVER</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</header>
+
+<main>
+  <!-- ========== PARA QUEM É ========== -->
+  <section class="para-quem">
+    <span class="pill" data-enter>PARA QUEM É</span>
+    <h2 data-enter style="--d:.2s"><b>O Sonolife foi feito</b> para você que...</h2>
+
+    <div class="beneficios">
+      <article class="beneficio" data-enter style="--d:.3s">
+        <span class="icon"><img src="assets/icon1.png" alt=""></span>
+        <h3>Acorda com dores e quer alívio real</h3>
+        <p>Alinhamento perfeito que descomprime a coluna e elimina as tensões nas costas e ombros.</p>
+      </article>
+      <article class="beneficio" data-enter style="--d:.55s">
+        <span class="icon"><img src="assets/icon2.png" alt=""></span>
+        <h3>Tem sono leve e acorda direto</h3>
+        <p>Tecnologia de absorção de movimento que garante estabilidade total, mesmo se você se mexer muito ou dividir a cama.</p>
+      </article>
+      <article class="beneficio" data-enter style="--d:.8s">
+        <span class="icon"><img src="assets/icon3.png" alt=""></span>
+        <h3>Tem uma rotina intensa</h3>
+        <p>Acelera a recuperação física e mental com um sono profundo, devolvendo sua energia máxima ao acordar.</p>
+      </article>
+      <article class="beneficio" data-enter style="--d:1.05s">
+        <span class="icon"><img src="assets/icon4.png" alt=""></span>
+        <h3>Cansou de trocar de colchão todo ano</h3>
+        <p>Materiais de altíssima durabilidade que não deformam com o tempo e mantêm o conforto de novo por anos.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== ESTATÍSTICA ========== -->
+  <section class="alerta">
+    <img class="paper" data-enter src="assets/paper.png" alt="1 em cada 3 pessoas sofre com dores ou fadiga por dormir no colchão errado.">
+    <div class="alerta__texto">
+      <h2 data-enter style="--d:.25s">Você sabia que <b>1 em cada 3 pessoas</b> dorme de forma inadequada e o colchão é o <b>principal culpado?</b></h2>
+      <p data-enter style="--d:.5s">Passamos um terço da vida na cama. Dormir em uma superfície desgastada ou sem o suporte correto sobrecarrega a coluna, trava a circulação e impede o corpo de atingir o sono profundo e reparador.</p>
+      <p data-enter style="--d:.75s">O <b>colchão SonoLife</b> foi desenvolvido para corrigir sua postura durante a noite, atuando como um verdadeiro aliado no alívio de dores e na recuperação real da sua energia.</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO ========== -->
+  <section class="contato">
+    <img class="cloud cloud--fright" src="assets/clouds-footer-right.png" alt="">
+    <img class="bed bed--footer" data-enter style="--d:.5s" src="assets/bed-footer.png" alt="Cama box Sonolife modelo Roma verde sobre nuvens">
+
+    <div class="card contato-card" data-enter style="--d:.1s">
+      <h2>Agora que você <b>já sabe disso tudo</b>, vai continuar adiando?</h2>
+      <p class="sub">Dê o primeiro passo hoje, sem custo e sem compromisso.</p>
+
+      <a class="ligue" href="tel:08000180037">
+        <span class="ligue__icon"><svg viewBox="0 0 24 24"><path fill="#132a4a" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
+        <span class="ligue__txt"><small>Ligue agora</small>0800 018 0037</span>
+      </a>
+
+      <div class="qr-row">
+        <a href="https://wa.me/5508000180037" class="qr" aria-label="Abrir WhatsApp da Sonolife"><img src="assets/qr.png" alt="QR Code do WhatsApp"></a>
+        <div class="qr-side">
+          <p>ou clique no<br>QR Code ao lado
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#132a4a" stroke-width="1.7" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path fill="#132a4a" d="M9 8.5c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .5-.2.7l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.7-.2l1.4.6c.5.2.5.7-.1 1-1 .7-2.2.6-3.6-.4a8 8 0 0 1-2.3-2.4C8.3 10.4 8.4 9.3 9 8.5z"/></svg>
+          </p>
+          <img class="logo logo--sm" src="assets/logo-footer.png" alt="Sonolife Colchões Planejados">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">Sonolife Colchões Planejados © 2026. Todos os direitos reservados</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
