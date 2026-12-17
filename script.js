@@ -58,3 +58,13 @@ function demo(nome, email) {
   form.reset();
   show(`Demonstração: inscrição de ${nome.split(' ')[0]} não foi enviada (sem servidor). Rode o server.js para salvar de verdade.`, 'ok');
 }
+
+// QR Code vetorial gerado a partir do link do WhatsApp (sempre nítido e igual ao link)
+(function () {
+  const a = document.getElementById('whats');
+  if (!a || typeof qrcode !== 'function') return;
+  const qr = qrcode(0, 'M');
+  qr.addData(a.href);
+  qr.make();
+  a.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+})();

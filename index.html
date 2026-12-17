@@ -7,63 +7,116 @@
 <meta name="claude:search" content="Landing page de cadastro da Sonolife Colchões Planejados, com céu azul, nuvens e camas box. O visitante preenche nome e e-mail para receber atendimento, lê para quem é o colchão e vê o telefone e o QR Code de contato. Os elementos entram descendo de cima com animação.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<!-- Símbolos vetoriais reutilizáveis (logo, alerta, textura do papel) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="logoInk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a5fa8"/><stop offset="1" stop-color="#1f3f7e"/></linearGradient>
+    <symbol id="logo" viewBox="0 0 96 46">
+      <g fill="none" stroke="#2c4c8c" stroke-width="1.5" stroke-linecap="round">
+        <path d="M10.5 6.5c0 7 1.2 11 4 14.5M18.5 6.5c0 7-1.2 11-4 14.5"/>
+        <path d="M14.5 21v9c0 6 3 8.5 9 8.5h13"/>
+        <circle cx="38.2" cy="38.5" r="1.6"/>
+      </g>
+      <circle cx="10.5" cy="5" r="1.4" fill="#e0303a"/><circle cx="18.5" cy="5" r="1.4" fill="#e0303a"/>
+      <text x="21.5" y="31" font-family="Nunito,sans-serif" font-weight="900" font-size="18.5" fill="url(#logoInk)" letter-spacing="-.2">Sonolife</text>
+      <text x="41.5" y="40.2" font-family="Nunito,sans-serif" font-weight="800" font-size="4.6" fill="#2c4c8c">Colchões Planejados</text>
+    </symbol>
+
+    <linearGradient id="warnFace" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#4b7fdc"/><stop offset=".45" stop-color="#21499f"/><stop offset="1" stop-color="#0f2e74"/></linearGradient>
+    <linearGradient id="warnRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d9cf0"/><stop offset="1" stop-color="#173b86"/></linearGradient>
+    <linearGradient id="warnMark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd9ec"/></linearGradient>
+    <symbol id="warn" viewBox="0 0 124 116">
+      <path d="M62 20 112 104H12Z" fill="#0a1c4d" stroke="#0a1c4d" stroke-width="20" stroke-linejoin="round" transform="translate(4 7)"/>
+      <path d="M62 20 112 104H12Z" fill="url(#warnFace)" stroke="url(#warnRim)" stroke-width="20" stroke-linejoin="round"/>
+      <path d="M62 34 99 98H25Z" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="54" y="40" width="16" height="38" rx="8" fill="url(#warnMark)"/>
+      <circle cx="62" cy="90" r="8" fill="url(#warnMark)"/>
+    </symbol>
+
+    <filter id="crumple" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".011 .016" numOctaves="4" seed="11"/>
+      <feDiffuseLighting lighting-color="#fff" surfaceScale="2.4"><feDistantLight azimuth="235" elevation="58"/></feDiffuseLighting>
+    </filter>
+  </defs>
+</svg>
+
 <!-- ========== HERO / CADASTRO ========== -->
-<header class="hero">
-  <img class="cloud cloud--left" src="assets/clouds-hero-left.png" alt="">
-  <img class="cloud cloud--top" src="assets/clouds-hero-top.png" alt="">
-  <img class="cloud cloud--bottom" src="assets/clouds-hero-bottom.png" alt="">
-  <img class="bed bed--hero" data-enter style="--d:.6s" src="assets/bed-hero.png" alt="Cama box Sonolife azul marinho sobre nuvens">
+<header class="sky sky--hero">
+  <div class="stage hero">
+    <img class="cloud cloud--left" src="assets/clouds-hero-left.webp" alt="">
+    <img class="cloud cloud--top" src="assets/clouds-hero-top.webp" alt="">
+    <img class="cloud cloud--bottom" src="assets/clouds-hero-bottom.webp" alt="">
+    <img class="bed bed--hero" data-enter style="--d:.6s" src="assets/bed-hero.webp" alt="Cama box Sonolife azul marinho sobre nuvens">
 
-  <div class="card form-card" data-enter style="--d:.1s">
-    <img class="logo" src="assets/logo.png" alt="Sonolife Colchões Planejados">
-    <h1 data-enter style="--d:.4s">Encontre o colchão ideal para suas noites de descanso!</h1>
-    <p class="sub" data-enter style="--d:.6s">Preencha o formulário e receba um atendimento personalizado da Sonolife.</p>
+    <div class="card form-card" data-enter style="--d:.1s">
+      <svg class="logo" role="img" aria-label="Sonolife Colchões Planejados"><use href="#logo"/></svg>
+      <h1 data-enter style="--d:.4s">Encontre o colchão ideal para suas noites de descanso!</h1>
+      <p class="sub" data-enter style="--d:.6s">Preencha o formulário e receba um atendimento personalizado da Sonolife.</p>
 
-    <p class="vagas" data-enter style="--d:.8s">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#132a4a" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#132a4a" stroke-width="1.8" stroke-linecap="round"/><g fill="#132a4a"><rect x="5.5" y="12.3" width="2.2" height="1.9"/><rect x="9" y="12.3" width="2.2" height="1.9"/><rect x="12.5" y="12.3" width="2.2" height="1.9"/><rect x="16" y="12.3" width="2.2" height="1.9"/><rect x="5.5" y="16" width="2.2" height="1.9"/><rect x="9" y="16" width="2.2" height="1.9"/><rect x="12.5" y="16" width="2.2" height="1.9"/><rect x="16" y="16" width="2.2" height="1.9"/></g></svg>
-      <strong>ÚLTIMAS VAGAS!</strong>
-    </p>
+      <p class="vagas" data-enter style="--d:.8s">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#132a4a" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#132a4a" stroke-width="1.8" stroke-linecap="round"/><g fill="#132a4a"><rect x="5.5" y="12.3" width="2.2" height="1.9"/><rect x="9" y="12.3" width="2.2" height="1.9"/><rect x="12.5" y="12.3" width="2.2" height="1.9"/><rect x="16" y="12.3" width="2.2" height="1.9"/><rect x="5.5" y="16" width="2.2" height="1.9"/><rect x="9" y="16" width="2.2" height="1.9"/><rect x="12.5" y="16" width="2.2" height="1.9"/><rect x="16" y="16" width="2.2" height="1.9"/></g></svg>
+        <strong>ÚLTIMAS VAGAS!</strong>
+      </p>
 
-    <form id="cadastro" novalidate data-enter style="--d:1s">
-      <label class="sr-only" for="nome">Seu nome</label>
-      <input id="nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
-      <label class="sr-only" for="email">Seu melhor e-mail</label>
-      <input id="email" name="email" type="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
-      <button type="submit">QUERO ME INSCREVER</button>
-      <p class="form-msg" role="status" aria-live="polite"></p>
-    </form>
+      <form id="cadastro" novalidate data-enter style="--d:1s">
+        <label class="sr-only" for="nome">Seu nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
+        <label class="sr-only" for="email">Seu melhor e-mail</label>
+        <input id="email" name="email" type="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+        <button type="submit">QUERO ME INSCREVER</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
   </div>
 </header>
 
 <main>
   <!-- ========== PARA QUEM É ========== -->
-  <section class="para-quem">
+  <section class="stage para-quem">
     <span class="pill" data-enter>PARA QUEM É</span>
     <h2 data-enter style="--d:.2s"><b>O Sonolife foi feito</b> para você que...</h2>
 
     <div class="beneficios">
       <article class="beneficio" data-enter style="--d:.3s">
-        <span class="icon"><img src="assets/icon1.png" alt=""></span>
+        <span class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#1d2b45" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M22 5h9c2 0 3 1.4 2.6 3l-.6 2.2H22.6c-1.6 0-2.4-1.2-2-2.4L21 6.6z"/><path d="M20.6 7.2 15 6.4l-1.6 2 6.8 1.3"/>
+          <path d="M21.6 13.4h11.6c1.8 0 2.8 1.5 2.3 3l-.7 2.1H22.2c-1.6 0-2.5-1.2-2-2.5z"/><path d="M20.4 15.6l-6.2-1.2-1.7 2.2 7.6 1.5"/>
+          <path d="M22 22h12.2c1.8 0 2.8 1.5 2.3 3l-.8 2.3H22.4c-1.7 0-2.6-1.3-2-2.6z"/><path d="M20.4 24.4l-6.6-1.1-1.6 2.3 8 1.3"/>
+          <path d="M22.8 31h11.8c1.8 0 2.6 1.6 2 3l-.9 2.2H23c-1.6 0-2.5-1.3-1.9-2.6z"/><path d="M21.2 33.3l-6.2-.6-1.4 2.4 7.6.5"/>
+          <path d="M24 40h9.6c1.6 0 2.3 1.5 1.7 2.8l-.5 1.2H24.6c-1.5 0-2.2-1.4-1.6-2.6z"/>
+          <path d="M33.8 10.4c2 .6 2.2 2.2.9 3M35 18.6c2 .6 2.2 2.3.8 3.3M35.8 27.4c1.8.8 1.8 2.4.4 3.4M35 36.3c1.4.8 1.2 2.4 0 3.4"/></g></svg></span>
         <h3>Acorda com dores e quer alívio real</h3>
         <p>Alinhamento perfeito que descomprime a coluna e elimina as tensões nas costas e ombros.</p>
       </article>
       <article class="beneficio" data-enter style="--d:.55s">
-        <span class="icon"><img src="assets/icon2.png" alt=""></span>
+        <span class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#1d2b45" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M6 9v30M6 31h36M6 36h36M42 22v17"/>
+          <rect x="8.5" y="22" width="9" height="5" rx="2.5"/>
+          <circle cx="16" cy="12.5" r="3.4"/>
+          <path d="M14.5 16.5 12 25h8l3-5.2"/><path d="M17.5 18.3l5 1.5 3.3-2.3"/>
+          <path d="M19.5 25.2c4-1.6 9-2.4 13-2.2 4.3.2 7.3 1.6 9.5 3.4V31H17.5"/></g></svg></span>
         <h3>Tem sono leve e acorda direto</h3>
         <p>Tecnologia de absorção de movimento que garante estabilidade total, mesmo se você se mexer muito ou dividir a cama.</p>
       </article>
       <article class="beneficio" data-enter style="--d:.8s">
-        <span class="icon"><img src="assets/icon3.png" alt=""></span>
+        <span class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#1d2b45" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="7" y="6" width="14" height="8" rx="2"/><path d="M21 8.6v2.8"/><rect x="9.2" y="8.2" width="3.2" height="3.6" rx=".6" fill="#1d2b45" stroke="none"/>
+          <circle cx="31" cy="13.5" r="4"/>
+          <path d="M28.6 18.6 23.4 28.8l1.4 1.4"/><path d="M27.4 20.8l-6.6 3.4-1.6 6.6"/>
+          <path d="M23.8 29.2 19.4 36.2 17.2 43"/><path d="M24.8 30.2l4.6 4.2-2.2 8.6"/></g></svg></span>
         <h3>Tem uma rotina intensa</h3>
         <p>Acelera a recuperação física e mental com um sono profundo, devolvendo sua energia máxima ao acordar.</p>
       </article>
       <article class="beneficio" data-enter style="--d:1.05s">
-        <span class="icon"><img src="assets/icon4.png" alt=""></span>
+        <span class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#1d2b45" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M6.5 22.5 12 16.5h24l5.5 6z"/>
+          <path d="M6.5 22.5v8c0 1.2.8 2 2 2h31c1.2 0 2-.8 2-2v-8"/><path d="M6.5 27.5h35"/></g>
+          <g fill="#1d2b45"><circle cx="15" cy="18.6" r=".9"/><circle cx="20" cy="18.6" r=".9"/><circle cx="25" cy="18.6" r=".9"/><circle cx="30" cy="18.6" r=".9"/><circle cx="35" cy="18.6" r=".9"/><circle cx="12.5" cy="21" r=".9"/><circle cx="18" cy="21" r=".9"/><circle cx="23.5" cy="21" r=".9"/><circle cx="29" cy="21" r=".9"/><circle cx="34.5" cy="21" r=".9"/><circle cx="39" cy="21" r=".9"/></g></svg></span>
         <h3>Cansou de trocar de colchão todo ano</h3>
         <p>Materiais de altíssima durabilidade que não deformam com o tempo e mantêm o conforto de novo por anos.</p>
       </article>
@@ -71,8 +124,16 @@
   </section>
 
   <!-- ========== ESTATÍSTICA ========== -->
-  <section class="alerta">
-    <img class="paper" data-enter src="assets/paper.png" alt="1 em cada 3 pessoas sofre com dores ou fadiga por dormir no colchão errado.">
+  <section class="stage alerta">
+    <div class="paper-wrap" data-enter>
+      <div class="paper">
+        <svg class="paper__tex" aria-hidden="true"><rect width="100%" height="100%" filter="url(#crumple)"/></svg>
+        <p class="paper__big">1 EM CADA<br>3 PESSOAS</p>
+        <p class="paper__small">Sofre com<br>dores ou fadiga<br>por dormir no<br>colchão errado.</p>
+      </div>
+      <svg class="warn warn--top" aria-hidden="true"><use href="#warn"/></svg>
+      <svg class="warn warn--side" aria-hidden="true"><use href="#warn"/></svg>
+    </div>
     <div class="alerta__texto">
       <h2 data-enter style="--d:.25s">Você sabia que <b>1 em cada 3 pessoas</b> dorme de forma inadequada e o colchão é o <b>principal culpado?</b></h2>
       <p data-enter style="--d:.5s">Passamos um terço da vida na cama. Dormir em uma superfície desgastada ou sem o suporte correto sobrecarrega a coluna, trava a circulação e impede o corpo de atingir o sono profundo e reparador.</p>
@@ -81,26 +142,28 @@
   </section>
 
   <!-- ========== CONTATO ========== -->
-  <section class="contato">
-    <img class="cloud cloud--fright" src="assets/clouds-footer-right.png" alt="">
-    <img class="bed bed--footer" data-enter style="--d:.5s" src="assets/bed-footer.png" alt="Cama box Sonolife modelo Roma verde sobre nuvens">
+  <section class="sky sky--contato">
+    <div class="stage contato">
+      <img class="cloud cloud--fright" src="assets/clouds-footer-right.webp" alt="">
+      <img class="bed bed--footer" data-enter style="--d:.5s" src="assets/bed-footer.webp" alt="Cama box Sonolife modelo Roma verde sobre nuvens">
 
-    <div class="card contato-card" data-enter style="--d:.1s">
-      <h2>Agora que você <b>já sabe disso tudo</b>, vai continuar adiando?</h2>
-      <p class="sub">Dê o primeiro passo hoje, sem custo e sem compromisso.</p>
+      <div class="card contato-card" data-enter style="--d:.1s">
+        <h2>Agora que você <b>já sabe disso tudo</b>, vai continuar adiando?</h2>
+        <p class="sub">Dê o primeiro passo hoje, sem custo e sem compromisso.</p>
 
-      <a class="ligue" href="tel:08000180037">
-        <span class="ligue__icon"><svg viewBox="0 0 24 24"><path fill="#132a4a" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
-        <span class="ligue__txt"><small>Ligue agora</small>0800 018 0037</span>
-      </a>
+        <a class="ligue" href="tel:08000180037">
+          <span class="ligue__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#132a4a" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
+          <span class="ligue__txt"><small>Ligue agora</small>0800 018 0037</span>
+        </a>
 
-      <div class="qr-row">
-        <a href="https://wa.me/5508000180037" class="qr" aria-label="Abrir WhatsApp da Sonolife"><img src="assets/qr.png" alt="QR Code do WhatsApp"></a>
-        <div class="qr-side">
-          <p>ou clique no<br>QR Code ao lado
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#132a4a" stroke-width="1.7" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path fill="#132a4a" d="M9 8.5c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .5-.2.7l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.7-.2l1.4.6c.5.2.5.7-.1 1-1 .7-2.2.6-3.6-.4a8 8 0 0 1-2.3-2.4C8.3 10.4 8.4 9.3 9 8.5z"/></svg>
-          </p>
-          <img class="logo logo--sm" src="assets/logo-footer.png" alt="Sonolife Colchões Planejados">
+        <div class="qr-row">
+          <a id="whats" href="https://wa.me/5508000180037" class="qr" aria-label="Abrir WhatsApp da Sonolife"></a>
+          <div class="qr-side">
+            <p>ou clique no<br>QR Code ao lado
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#132a4a" stroke-width="1.7" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path fill="#132a4a" d="M9 8.5c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .5-.2.7l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.7-.2l1.4.6c.5.2.5.7-.1 1-1 .7-2.2.6-3.6-.4a8 8 0 0 1-2.3-2.4C8.3 10.4 8.4 9.3 9 8.5z"/></svg>
+            </p>
+            <svg class="logo logo--sm" role="img" aria-label="Sonolife Colchões Planejados"><use href="#logo"/></svg>
+          </div>
         </div>
       </div>
     </div>
@@ -109,6 +172,7 @@
 
 <footer class="rodape">Sonolife Colchões Planejados © 2026. Todos os direitos reservados</footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" integrity="sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="script.js"></script>
 </body>
 </html>
